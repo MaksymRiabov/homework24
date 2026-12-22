@@ -1,0 +1,40 @@
+body {
+    background-color: azure;
+}
+
+h1 {
+    font-family: "Alegreya", serif;
+    font-weight: 700;
+    text-align: center;
+}
+
+h2 {
+    font-family: "Alegreya", serif;
+    font-weight: 700;
+}
+
+ul {
+    list-style: none;
+}
+
+button:hover, button:focus {
+  color: darkred;
+  background-color: lightpink;
+}
+
+.container {
+  display: flex;
+  margin: 0 auto;
+}
+
+.container div {
+    width: 50%;
+    height: 100%;
+}
+
+.first-div {
+  background-color: antiquewhite;}
+
+.second-div {
+  background-color: aquamarine;
+}
